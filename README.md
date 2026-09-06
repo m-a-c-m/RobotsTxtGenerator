@@ -1,6 +1,6 @@
-# 🤖 robots.txt Generator — Generador de archivos robots.txt
+# robots.txt Generator — Free Online Tool
 
-**Free robots.txt Generator.** Generate a robots.txt file allowing or blocking crawlers, with custom per-User-agent rules, known AI bot blocking (GPTBot, ClaudeBot, CCBot), Crawl-delay and Sitemap. No sign-up, no ads, 100% client-side.
+**robots.txt Generator.** Generate your robots.txt with per-bot rules, sitemap and AI crawler blocking. No sign-up, no ads, 100% client-side.
 
 🌐 **Demo en vivo / Live demo:** [miguelacm.es/tools/robots-txt-generator](https://miguelacm.es/tools/robots-txt-generator)
 
@@ -13,13 +13,9 @@
 
 ## ✨ Features
 
-- **3 modos / 3 modes:** allow all, block all, or custom rules
-- **Bloqueo de bots IA / AI bot blocking:** GPTBot, ClaudeBot, CCBot, Applebot + free-text field for any other
-- **Crawl-delay y Sitemap:** both configurable from the same panel
-- **Copiar y descargar / Copy and download:** get the ready-to-use robots.txt file
-- **Sin servidor / Zero server:** Everything runs in the browser — nothing is ever uploaded
-- **Embebible / Embeddable:** Use it as an iframe on any website
-- **Open source:** MIT license, use it freely
+- **🤖 Per-bot rules:** Allow or block any user-agent, including AI crawlers.
+- **🗺️ Sitemap + crawl-delay:** Add your sitemap and tune the crawl delay.
+- **🔒 100% private:** Generated locally, ready to copy.
 
 ---
 
@@ -45,15 +41,13 @@ NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/robots-txt-generator
 
 ## 📦 Embed on your website
 
-### Iframe (plug & play)
-
 ```html
 <iframe
   src="https://miguelacm.es/embed/robots-txt-generator"
   width="100%"
   height="700"
   style="border:none;border-radius:12px;"
-  title="Generador de robots.txt Gratis Online — miguelacm.es"
+  title="robots.txt Generator — miguelacm.es"
   loading="lazy"
 ></iframe>
 ```
@@ -62,11 +56,11 @@ NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/robots-txt-generator
 
 ```html
 <a href="https://miguelacm.es/tools/robots-txt-generator" target="_blank" rel="noopener">
-  Generador de robots.txt gratis por MACM
+  robots.txt Generator — free tool by MACM
 </a>
 ```
 
-> 💡 The link option generates a real backlink that benefits the project. Recommended if your platform supports custom HTML.
+> 💡 The link option generates a real backlink that benefits the project.
 
 ---
 
@@ -74,7 +68,7 @@ NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/robots-txt-generator
 
 | Technology | Version | Purpose |
 |---|---|---|
-| [Next.js](https://nextjs.org) | 16 | React framework + SSG |
+| [Next.js](https://nextjs.org) | 16 | React framework |
 | [TypeScript](https://www.typescriptlang.org) | 5 | Type safety |
 | [Tailwind CSS](https://tailwindcss.com) | 4 | Styling |
 | [react-icons](https://react-icons.github.io/react-icons/) | 5 | Icons |
